@@ -1,0 +1,5 @@
+GitHub is an online platform used to store, manage, and share programming code.
+ It helps developers work together on projects.
+ We can upload our code from VS Code to GitHub using Git. 
+It also helps us track changes, fix errors, and manage different versions of a project. 
+GitHub is very useful for students and software developers to learn coding and build projects.
